@@ -5,12 +5,12 @@
 [補足 MetaboAnalystの使い方（PDF）](https://github.com/nsaku/ku2023/raw/main/231004_sup_metaboanalyst.pdf)<br/>
 [デモデータ（Excel、PWつき）](https://github.com/nsaku/ku2023/raw/main/231004_sampledata.xlsx)<br/>
 
-[t-検定（Excel）と分布の描画](https://github.com/nsaku/ku2023/raw/main/231004_kentei_bunpu.xlsx)<br/>
+[t-検定と分布の描画（Excel）](https://github.com/nsaku/ku2023/raw/main/231004_kentei_bunpu.xlsx)<br/>
 [ANOVA（Excel）](https://github.com/nsaku/ku2023/raw/main/231004_anova.xlsx)<br/>
 
-[Excelの基本操作](https://github.com/nsaku/ku2023/raw/main/231004_sup_excel_basic_use.pdf)<br/>
-[Excelで分布を描く方法](https://github.com/nsaku/ku2023/raw/main/231004_sup_excel_dist.pdf)<br/>
-[Excelで散布図を描く方法](https://github.com/nsaku/ku2023/raw/main/231004_sup_excel_scatter.pdf)<br/>
+[Excelの基本操作（PDF）](https://github.com/nsaku/ku2023/raw/main/231004_sup_excel_basic_use.pdf)<br/>
+[Excelで分布を描く方法（PDF）](https://github.com/nsaku/ku2023/raw/main/231004_sup_excel_dist.pdf)<br/>
+[Excelで散布図を描く方法（PDF）](https://github.com/nsaku/ku2023/raw/main/231004_sup_excel_scatter.pdf)<br/>
 
 # リンク
 
