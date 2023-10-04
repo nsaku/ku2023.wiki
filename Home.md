@@ -4,7 +4,7 @@
 [補足 F分布とカイ二乗分布（PDF）](https://github.com/nsaku/ku2023/raw/main/231004_sup_fdist.pdf)<br/>
 [補足 MetaboAnalystの使い方（PDF）](https://github.com/nsaku/ku2023/raw/main/231004_sup_metaboanalyst.pdf)<br/>
 [デモデータ（Excel、PWつき）](https://github.com/nsaku/ku2023/raw/main/231004_sampledata.xlsx)<br/>
-[デモデータMetaboAnalyst入力用（CSV、PWつき）](https://github.com/nsaku/ku2023/raw/main/231004_sampledata_mod.zip)<br/>
+[デモデータMetaboAnalyst入力用（CSV、PWつき）](https://github.com/nsaku/ku2023/raw/main/231004_sampledata_mod.csv)<br/>
 
 [t-検定と分布の描画（Excel）](https://github.com/nsaku/ku2023/raw/main/231004_kentei_bunpu.xlsx)<br/>
 [ANOVA（Excel）](https://github.com/nsaku/ku2023/raw/main/231004_anova.xlsx)<br/>
